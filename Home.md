@@ -1,1 +1,5 @@
-Welcome to the urara-challenge wiki!
+このWikiページではウララ検出チャレンジへの貢献者向けのデータ提供方法や規約などについて記しています。
+
+## URL集
+
+- [ウララ検出チャレンジのデータ提供における規約](https://github.com/Ar-Ray-code/urara-challenge/wiki/ウララ検出チャレンジのデータ提供における規約)
